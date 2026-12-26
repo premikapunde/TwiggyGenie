@@ -9,7 +9,7 @@ from fastapi import FastAPI, HTTPException, Depends
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from backend.auth import (
+from auth import (
     router as auth_router,
     init_auth_db,
     get_current_user
