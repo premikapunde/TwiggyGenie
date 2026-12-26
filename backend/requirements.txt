@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+httpx
+mcp
+python-jose[cryptography]
+passlib[bcrypt]
+openai
