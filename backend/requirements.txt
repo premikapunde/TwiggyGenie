@@ -6,3 +6,4 @@ mcp
 python-jose[cryptography]
 passlib[bcrypt]
 openai
+pwdlib[argon2]
