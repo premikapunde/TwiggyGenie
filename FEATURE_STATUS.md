@@ -1,13 +1,13 @@
 # Twiggy Genie – Feature Status
 
 ## Milestone 1: Authentication and User Profile
-Status: Implemented
+**Status: Implemented**
 - User Registration
 - User Login
 - Authentication using JWT
 
 ## Milestone 2: Commerce API
-Status: Implemented
+**Status: Implemented**
 - Restaurant Search
 - Menu and Dish Listing
 - Cart Management
@@ -17,20 +17,25 @@ Status: Implemented
 - Order Cancellation
 
 ## Milestone 3: MCP Server
-Status: Partially Implemented
+**Status: Partially Implemented**
 - MCP Server Setup
 - Eight MCP Tools Registered
 - Restaurant Search Tool Tested
-- Individual Tool Testing Pending
+- Menu Retrieval Tool Tested
+- Remaining Individual Tool Testing Pending
 
 ## Milestone 4: AI Agent
-Status: Pending
-- AI Agent Tool Calling – Pending
-- Natural Language Order Processing – Pending
-- MCP Tool Integration with AI Agent – Pending
+**Status: Partially Implemented**
+- Ollama Qwen2.5:3B Local Model Integrated
+- AI Agent Connected with MCP Server
+- Dynamic MCP Tool Discovery
+- `search_restaurants` Tool Calling – Tested
+- `get_menu` Tool Calling – Tested
+- Full Conversational Ordering Workflow – Pending
+- Remaining MCP Tool Integration – Pending
 
 ## Milestone 5: Guardrails
-Status: Partially Implemented
+**Status: Partially Implemented**
 - Input Validation
 - Order Confirmation Safety
 - Jain and Non-Vegetarian Conflict Detection – Tested
@@ -38,7 +43,7 @@ Status: Partially Implemented
 - Complete Guardrail Evaluation – Pending
 
 ## Milestone 6: Evaluation
-Status: Implemented (API Evaluation)
+**Status: Implemented (API Evaluation)**
 - 26 Automated API Test Cases
 - 26 Tests Passed
 - 0 Tests Failed
