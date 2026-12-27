@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const API = "https://twiggy-genie-83sg-jhrk17o8x-premikapunde.vercel.app";
+const API = "https://twiggy-genie-83sg.vercel.app";
 
 function App() {
   const [city, setCity] = useState("Bengaluru");
