@@ -1,26 +1,29 @@
 # Twiggy Genie – AI Usage Log
 
-## 1. AI Tools Used
-- ChatGPT: Used for project planning, coding assistance, debugging, documentation, and troubleshooting.
+## AI Tools Used
+- ChatGPT
+- Ollama
+- Qwen2.5:3B Local Language Model
 
-## 2. AI Usage in Development
-- Assistance with FastAPI backend development.
-- Assistance with React frontend development.
-- Assistance with REST API integration.
-- Assistance with MCP server setup and tool registration.
-- Assistance with debugging deployment issues.
-- Assistance with project documentation.
+## AI Usage
+- Project planning and feature development guidance.
+- Python and React code assistance.
+- Debugging and troubleshooting.
+- Documentation preparation and improvement.
+- Local AI model integration using Ollama.
+- MCP tool discovery and tool-calling implementation.
 
-## 3. Human Contributions
-- Project setup and configuration.
-- Running and testing the application.
-- Frontend and backend integration.
-- GitHub repository management.
-- Vercel deployment.
-- Verification of application features.
+## AI Agent Integration
+- Integrated Ollama Qwen2.5:3B as the local language model.
+- Connected the AI Agent to the MCP server.
+- Implemented dynamic MCP tool discovery.
+- Successfully tested `search_restaurants`.
+- Successfully tested `get_menu`.
 
-## 4. AI Agent Implementation Status
-The MCP server has eight registered tools. Full AI agent tool-calling integration is still pending verification.
+## Pending Work
+- Integration of remaining MCP tools with the AI Agent.
+- Complete conversational ordering workflow.
+- Full AI Agent evaluation and guardrail testing.
 
-## 5. Transparency
-AI assistance was used during development. Project functionality and implementation status are reported according to the tests performed.
+## Developer Responsibility
+All generated code and AI-assisted changes are reviewed and tested by the developer before submission.
