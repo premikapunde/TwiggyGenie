@@ -53,3 +53,69 @@ The MCP server has been started successfully and all eight required tools have b
 The automated API evaluation suite contains 26 test cases. All 26 tests passed with zero failures using Pytest.
 
 The AI Agent tool-calling integration and complete guardrail evaluation are still pending.
+
+## 7. System Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
+    B --> C[FastAPI Backend]
+    C --> D[Authentication and JWT]
+    C --> E[Restaurant and Dish JSON Data]
+    C --> F[SQLite Database]
+    B --> G[MCP Client]
+    G --> H[MCP Server]
+    H --> C
+    C --> I[Order Management]
+    I --> F
+```
+
+## 8. Database Data Model
+
+### Users
+- Stores registered user and authentication information.
+- User authentication is handled by the authentication module.
+
+### Carts
+- user_id – Identifies the cart owner.
+- items – Stores cart items and quantities in JSON format.
+- updated_at – Stores the last cart update time.
+
+### Orders
+- id – Unique order identifier.
+- user_id – Identifies the user who placed the order.
+- restaurant_id – Identifies the selected restaurant.
+- items – Stores ordered dishes in JSON format.
+- total – Stores the order amount.
+- status – Stores the current order status.
+- created_at – Stores the order creation time.
+
+### Restaurant and Dish Data
+- Restaurant and dish information is stored in JSON datasets.
+- These datasets are loaded by the FastAPI backend.
+
+## 9. Technology Trade-offs
+
+### React.js
+- Advantage: Reusable components and interactive user interface.
+- Trade-off: Requires a separate backend API for data operations.
+
+### FastAPI
+- Advantage: Lightweight, fast API development and automatic API documentation.
+- Trade-off: Requires proper authentication, validation, and error handling.
+
+### SQLite
+- Advantage: Simple setup and no separate database server required.
+- Trade-off: Not ideal for high-concurrency production workloads.
+
+### JSON Datasets
+- Advantage: Easy to maintain and load restaurant and dish information.
+- Trade-off: Not suitable for frequent real-time updates or large-scale data management.
+
+### MCP
+- Advantage: Provides a standardized way to expose application functions as tools.
+- Trade-off: Requires an AI agent integration to enable autonomous tool calling.
+
+### Vercel
+- Advantage: Convenient deployment for web applications and serverless APIs.
+- Trade-off: Serverless storage and execution constraints require additional planning for persistent data.
