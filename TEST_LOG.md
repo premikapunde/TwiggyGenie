@@ -25,9 +25,31 @@
 - Backend Health Endpoint – Passed
 - Live Restaurant API – Passed
 - Frontend and Backend Connection – Passed
+- Live Website in Incognito Mode – Passed
 
-## 7. Pending Tests
-- AI Agent Tool Calling
-- Guardrails
-- 25+ Evaluation Test Cases
+## 7. AI Assistant and Filtering Tests
+- Vegetarian Food Filtering – Passed
+- Jain-Friendly Food Filtering – Passed
+- Non-Vegetarian Food Filtering – Passed
+- Budget Filtering – Passed
+- No Matching Results Handling – Passed
 
+## 8. Guardrails
+- Jain and Non-Vegetarian Conflict Detection – Passed
+- Invalid Food Preference Handling – Passed
+
+## 9. Pending Evaluation Tests
+- AI Agent Tool Calling – Pending
+- MCP Tool Integration with AI Agent – Pending
+- 25+ Evaluation Test Cases – Pending
+- Complete Guardrail Evaluation – Pending
+
+## 10. Current Project Status
+- Live Frontend Deployment – Verified
+- Live Backend Health – Verified
+- Restaurant and Dish APIs – Verified
+- Authentication – Tested
+- Order Management – Tested
+- AI Assistant Filtering – Tested
+- AI Agent Integration – Pending
+- Full Evaluation Suite – Pending
