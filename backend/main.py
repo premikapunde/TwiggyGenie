@@ -319,6 +319,12 @@ def ai_food_assistant(request: AssistantRequest):
         veg_type = "veg"
 
     if "jain" in message or "जैन" in message:
+        if veg_type == "nonveg":
+            raise HTTPException(
+                status_code=400,
+                detail="Jain-friendly food must be vegetarian. Please choose vegetarian food."
+            )
+
         jain_friendly = True
         veg_type = "veg"
 
