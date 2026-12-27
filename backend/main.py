@@ -27,9 +27,10 @@ app.include_router(auth_router)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
+  allow_origins=[
     "http://localhost:5173",
     "https://twiggy-genie-q6vbh4ghe-premikapunde.vercel.app",
+    "https://twiggy-genie-five-psi.vercel.app",
 ],
     allow_credentials=True,
     allow_methods=["*"],
