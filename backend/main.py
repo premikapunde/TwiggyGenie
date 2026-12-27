@@ -425,6 +425,21 @@ def ai_food_assistant(request: AssistantRequest):
             "city": restaurant.get("city")
         })
 
+    if not recommendations:
+        return {
+            "message": "Sorry, no dishes match your preferences. Please increase your budget or change your filters.",
+            "customer_query": request.message,
+            "detected_preferences": {
+                "veg_type": veg_type,
+                "jain_friendly": jain_friendly,
+                "max_price": max_price,
+                "max_spice_level": max_spice,
+                "min_rating": min_rating
+            },
+            "total_results": 0,
+            "recommendations": []
+        }
+
     return {
         "message": "Here are your food recommendations!",
         "customer_query": request.message,
@@ -438,7 +453,6 @@ def ai_food_assistant(request: AssistantRequest):
         "total_results": len(results),
         "recommendations": recommendations
     }
-
 
 # ---------------- CART AND ORDER MODELS ----------------
 
