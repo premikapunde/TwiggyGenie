@@ -20,21 +20,27 @@ Status: Implemented
 Status: Partially Implemented
 - MCP Server Setup
 - Eight MCP Tools Registered
+- Restaurant Search Tool Tested
 - Individual Tool Testing Pending
 
 ## Milestone 4: AI Agent
-Status: Pending Verification
-- AI Agent Tool Calling
-- Natural Language Order Processing
+Status: Pending
+- AI Agent Tool Calling – Pending
+- Natural Language Order Processing – Pending
+- MCP Tool Integration with AI Agent – Pending
 
 ## Milestone 5: Guardrails
-Status: Pending
+Status: Partially Implemented
 - Input Validation
 - Order Confirmation Safety
-- Invalid Request Handling
+- Jain and Non-Vegetarian Conflict Detection – Tested
+- Invalid Request Handling – Tested
+- Complete Guardrail Evaluation – Pending
 
 ## Milestone 6: Evaluation
-Status: Pending
-- 25+ Evaluation Test Cases
-- Test Results and Analysis
-
+Status: Implemented (API Evaluation)
+- 26 Automated API Test Cases
+- 26 Tests Passed
+- 0 Tests Failed
+- Pytest Test Framework
+- AI Agent Evaluation – Pending
