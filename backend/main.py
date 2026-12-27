@@ -38,7 +38,7 @@ app.add_middleware(
 
 BASE_PATH = Path(__file__).resolve().parent.parent
 RESTAURANTS_PATH = Path(__file__).resolve().parent / "dataset" / "restaurants.json"
-DISHES_PATH = Path(__file__).resolve().parent.parent / "dataset" / "dishes.json"
+DISHES_PATH = Path(__file__).resolve().parent / "dataset" / "dishes.json"
 DATABASE_PATH = Path("/tmp/orders.db") if os.getenv("VERCEL") else BASE_PATH / "backend" / "orders.db"
 
 
