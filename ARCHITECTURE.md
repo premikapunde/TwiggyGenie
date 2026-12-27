@@ -48,4 +48,8 @@ The frontend and backend are deployed using Vercel.
 ## 6. Current Implementation Status
 The live frontend and backend have been tested for registration, login, restaurant search, menu browsing, cart operations, order preview, order confirmation, tracking, and cancellation.
 
-The MCP server exposes eight registered tools. Further AI agent integration, guardrail validation, and evaluation testing remain to be verified.
+The MCP server has been started successfully and all eight required tools have been registered. Individual tool testing is still in progress.
+
+The automated API evaluation suite contains 26 test cases. All 26 tests passed with zero failures using Pytest.
+
+The AI Agent tool-calling integration and complete guardrail evaluation are still pending.
